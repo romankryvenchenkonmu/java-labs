@@ -21,3 +21,4 @@
 | 1 | Git | `lab1` | - |
 | 2 | Матриця | `lab2` | `ua.javalabs.lab2.MatrixApp` |
 | 3 | ООП, MVC | `lab3` | `ua.javalabs.lab3.Run` |
+| 4 | JSON, JUnit | `lab4` | `ua.javalabs.lab4.Run` |
