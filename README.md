@@ -20,3 +20,4 @@
 | 0 | Hello world | `lab0` | `ua.javalabs.lab0.HelloWorld` |
 | 1 | Git | `lab1` | - |
 | 2 | Матриця | `lab2` | `ua.javalabs.lab2.MatrixApp` |
+| 3 | ООП, MVC | `lab3` | `ua.javalabs.lab3.Run` |
