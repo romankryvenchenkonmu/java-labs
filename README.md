@@ -22,3 +22,17 @@
 | 2 | Матриця | `lab2` | `ua.javalabs.lab2.MatrixApp` |
 | 3 | ООП, MVC | `lab3` | `ua.javalabs.lab3.Run` |
 | 4 | JSON, JUnit | `lab4` | `ua.javalabs.lab4.Run` |
+| 5 | JDBC | `lab5` | `ua.javalabs.lab5.Run` |
+
+## База даних для лабораторної роботи 5
+
+1. Запустіть сервер PostgreSQL.
+2. Створіть базу даних `java_labs`.
+3. Виконайте в ній скрипт `lab5/src/main/resources/database.sql`.
+4. Скопіюйте `lab5/db.properties.example` у файл `lab5/db.properties`
+   та впишіть свої параметри під'єднання.
+5. Запустіть клас `ua.javalabs.lab5.Run` з робочою текою `lab5`.
+
+## Тести
+
+У вікні Maven виконайте ціль `test`.

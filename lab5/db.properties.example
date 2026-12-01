@@ -1,0 +1,5 @@
+# Скопіюйте цей файл під назвою db.properties і впишіть свої дані.
+# Файл db.properties не потрапляє в Git.
+db.url=jdbc:postgresql://localhost:5432/java_labs
+db.user=postgres
+db.password=
